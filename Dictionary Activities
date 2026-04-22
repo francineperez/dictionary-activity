@@ -1,0 +1,42 @@
+# Part 1: Basic Dictionary
+student = {
+    "name": "Francine",
+    "age": 21,
+    "course": "IT"
+}
+
+print(student["name"]) # Should print Francine
+
+# Part 2: Add and Update
+student = {"name": "Francine", "age": 21}
+
+# 1. Add "grade": 95
+student["grade"] = 95
+
+# 2. Change age to 22
+student["age"] = 22
+
+print(student)
+
+# Part 3: Loop Through Dictionary
+car = {"brand": "Toyota", "model": "Corolla", "year": 2020}
+
+for key, value in car.items():
+    print(f"{key} : {value}")
+
+# Part 4: Mini Phonebook
+# 1. Create a dictionary of 3 people
+phonebook = {
+    "Joy": "0912-345-6789",
+    "Mark": "0917-555-1234",
+    "Josh": "0922-987-6543"
+}
+
+# 2. Ask user for a name
+name = "Josh"
+
+# 3. Print the number (with a check to see if the name exists)
+if name in phonebook:
+    print(f"The number for {name} is: {phonebook[name]}")
+else:
+    print("Name not found in the phonebook.")
